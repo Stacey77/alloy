@@ -1,0 +1,1 @@
+{\n  "name": "agentic-integration",\n  "version": "1.0.0",\n  "description": "Node.js starter file for agentic/AI stack integration",\n  "main": "index.js",\n  "scripts": {\n    "test": "echo 'Error: no test specified' && exit 1"\n  },\n  "author": "Your Name",\n  "license": "ISC"\n}
